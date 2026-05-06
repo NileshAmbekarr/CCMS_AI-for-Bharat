@@ -32,7 +32,7 @@ class Settings(BaseSettings):
     CORS_ORIGINS: str = "http://localhost:3000"
 
     # Tesseract OCR
-    TESSERACT_CMD: str = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+    TESSERACT_CMD: str = "/usr/bin/tesseract"  # Linux/Docker default; override in .env for Windows
 
     # Extraction Prompt Version
     EXTRACTION_PROMPT_VERSION: str = "v1.0.0"
